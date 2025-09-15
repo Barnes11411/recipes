@@ -4,4 +4,4 @@
 * lime $1.00
 * salt $3.00
 ## Instructions
-*put one avocado into a bowl
+* peel the avocados
