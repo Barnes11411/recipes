@@ -5,3 +5,4 @@
 * salt $3.00
 ## Instructions
 * peel the avocados
+100
